@@ -1,1 +1,1 @@
-Welcome to the CRAFT wiki!
+[論文-日本語訳](https://github.com/inouetaka/CRAFT/wiki/論文-日本語訳)
